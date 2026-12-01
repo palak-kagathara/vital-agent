@@ -1,0 +1,194 @@
+[
+  {
+    "id": "who_physical_activity",
+    "source": "World Health Organization (WHO) 2020 Guidelines on Physical Activity",
+    "category": "activity",
+    "title": "Adult Physical Activity Recommendation",
+    "content": "Adults aged 18-64 should do at least 150-300 minutes of moderate-intensity aerobic physical activity, or at least 75-150 minutes of vigorous-intensity aerobic physical activity throughout the week. Muscle-strengthening activities should be done involving major muscle groups on 2 or more days a week. Breaking prolonged sitting with 2-3 minute walking breaks significantly reduces postprandial glucose and improves vascular function.",
+    "keywords": ["exercise", "walking", "steps", "active minutes", "sedentary", "strength", "aerobic"]
+  },
+  {
+    "id": "nsf_sleep_duration",
+    "source": "National Sleep Foundation (NSF) Consensus Guidelines",
+    "category": "sleep",
+    "title": "Optimal Sleep Duration & Regularity for Adults",
+    "content": "Adults require 7 to 9 hours of sleep per night for optimal cognitive function, immune resilience, and metabolic health. Sleep consistency—going to bed and waking up within 30-45 minutes of the same time daily—is just as critical as total sleep duration. Circadian rhythm disruption from irregular bedtimes impairs insulin sensitivity and elevates evening cortisol.",
+    "keywords": ["sleep", "insomnia", "bedtime", "rem", "deep sleep", "circadian rhythm", "recovery"]
+  },
+  {
+    "id": "icmr_dietary_protein",
+    "source": "ICMR - National Institute of Nutrition (NIN) Dietary Guidelines for Indians 2024",
+    "category": "nutrition",
+    "title": "Dietary Protein and Meal Composition Guidelines",
+    "content": "An adult requires approximately 0.83g to 1.2g of protein per kg of body weight daily. For active individuals or those aiming for muscle retention during weight loss, 1.2g to 1.6g per kg is recommended. Meals should prioritize whole pulses, legumes, dairy, eggs, or lean poultry, ensuring at least 15-20% of total daily energy from quality protein.",
+    "keywords": ["protein", "calories", "diet", "macros", "pulses", "fiber", "indian diet", "icmr", "muscle"]
+  },
+  {
+    "id": "icmr_vegetarian_protein_pairing",
+    "source": "ICMR-NIN 2024 Nutritional Recommendations for Plant-Based Diets",
+    "category": "nutrition",
+    "title": "Complementary Amino Acid Pairing in Vegetarian Diets",
+    "content": "Plant protein sources often lack specific essential amino acids (e.g. cereals are low in lysine, while pulses are low in methionine). Combining cereals and pulses in a 3:1 or 4:1 ratio (such as Roti with Dal, Khichdi, or Idli with Sambar) provides a complete amino acid profile comparable to animal protein. Incorporating paneer, curd, or roasted chana significantly boosts biological value.",
+    "keywords": ["vegetarian", "plant protein", "amino acids", "dal", "roti", "khichdi", "paneer", "lysine", "methionine"]
+  },
+  {
+    "id": "aha_resting_heart_rate",
+    "source": "American Heart Association (AHA) Standards",
+    "category": "heart",
+    "title": "Resting Heart Rate and Heart Rate Variability (HRV)",
+    "content": "A normal resting heart rate for adults ranges from 60 to 100 beats per minute, with well-conditioned individuals often exhibiting 45-60 bpm. A sudden sustained elevation in resting heart rate (+7 to +10 bpm above baseline) accompanied by depressed HRV often signifies systemic physiological stress, impending viral infection, overtraining, or chronic dehydration.",
+    "keywords": ["heart rate", "rhr", "hrv", "cardiovascular", "blood pressure", "vitals", "recovery", "pulse"]
+  },
+  {
+    "id": "who_hypertension_lifestyle",
+    "source": "WHO Guidelines on the Management of Hypertension",
+    "category": "heart",
+    "title": "Lifestyle Modification for Blood Pressure Control",
+    "content": "Reducing sodium intake to less than 2000mg/day (approx 5g salt), increasing dietary potassium from fruits and vegetables, maintaining healthy body weight (BMI 18.5-24.9), engaging in regular aerobic exercise, and practicing stress reduction can lower systolic blood pressure by 5 to 14 mmHg.",
+    "keywords": ["blood pressure", "hypertension", "sodium", "salt", "dash diet", "systolic", "diastolic", "potassium"]
+  },
+  {
+    "id": "icmr_hydration",
+    "source": "ICMR-NIN Hydration Guidelines",
+    "category": "nutrition",
+    "title": "Daily Water and Electrolyte Balance",
+    "content": "Healthy adults in tropical/temperate climates should consume between 2.5 to 3.5 liters of fluid daily. Mild dehydration (loss of 1-2% body water) impairs attention, increases fatigue, and artificially elevates resting heart rate during moderate activity. Water, tender coconut water, buttermilk (chaas), and herbal infusions are optimal hydration choices.",
+    "keywords": ["water", "hydration", "fluid", "electrolytes", "dehydration", "chaas", "coconut water"]
+  },
+  {
+    "id": "apa_stress_management",
+    "source": "American Psychological Association (APA) Stress & Health Guidelines",
+    "category": "mental",
+    "title": "Micro-Habits for Acute Stress Reduction",
+    "content": "Practicing slow, paced diaphragmatic breathing (e.g. 4 seconds in, 6 seconds out or physiological sigh) for 3 to 5 minutes rapidly activates the parasympathetic nervous system via the vagus nerve, reducing acute heart rate and subjective anxiety scores.",
+    "keywords": ["stress", "anxiety", "breathing", "mental health", "mood", "cortisol", "vagus nerve"]
+  },
+  {
+    "id": "ada_glycemic_control",
+    "source": "American Diabetes Association (ADA) Clinical Guidelines",
+    "category": "nutrition",
+    "title": "Glycemic Index, Insulin Sensitivity & Carbohydrate Quality",
+    "content": "Prioritize complex carbohydrates with low-to-medium glycemic index (GI < 55) such as oats, steel-cut barley, millets (bajra, ragi, jowar), and non-starchy vegetables. Pairing carbohydrates with dietary fiber, lean protein, or healthy fats blunts postprandial glucose excursions and improves insulin sensitivity.",
+    "keywords": ["diabetes", "glucose", "glycemic index", "insulin", "millets", "oats", "sugar", "carbs"]
+  },
+  {
+    "id": "acsm_zone2_cardio",
+    "source": "American College of Sports Medicine (ACSM) Aerobic Guidelines",
+    "category": "activity",
+    "title": "Zone 2 Low-Intensity Aerobic Training for Metabolic Health",
+    "content": "Zone 2 training (exercising at 60-70% of maximum heart rate, where you can still speak in full sentences) maximizes mitochondrial density, lactate clearance, and lipid oxidation. Accumulating 120-180 minutes of Zone 2 cardio (brisk walking, easy jogging, or cycling) per week drastically improves metabolic flexibility and longevity.",
+    "keywords": ["zone 2", "cardio", "fat burn", "mitochondria", "aerobic", "heart rate zones", "endurance"]
+  },
+  {
+    "id": "nsf_circadian_light",
+    "source": "National Sleep Foundation - Circadian Biology Guidelines",
+    "category": "sleep",
+    "title": "Natural Light Exposure and Melatonin Regulation",
+    "content": "Exposing eyes to 10-30 minutes of natural outdoor sunlight within 1 hour of waking up anchors the master circadian clock in the suprachiasmatic nucleus (SCN), optimizing daytime alertness and setting the timer for nocturnal melatonin release. Avoid blue light and bright overhead screens 90 minutes before bedtime.",
+    "keywords": ["circadian", "sunlight", "melatonin", "blue light", "sleep hygiene", "wakefulness", "morning"]
+  },
+  {
+    "id": "who_daily_fiber",
+    "source": "WHO / FAO Dietary Fiber Recommendations",
+    "category": "nutrition",
+    "title": "Dietary Fiber and Gut Microbiome Diversity",
+    "content": "Consuming at least 25-35g of total dietary fiber per day from legumes, fruits, vegetables, and whole seeds promotes production of short-chain fatty acids (SCFAs like butyrate), lowers circulating LDL cholesterol, and maintains gut barrier integrity.",
+    "keywords": ["fiber", "gut health", "cholesterol", "microbiome", "digestive", "constipation"]
+  },
+  {
+    "id": "mifflin_st_jeor_bmr",
+    "source": "Clinical Nutrition Evidence - Energy Expenditure Guidelines",
+    "category": "nutrition",
+    "title": "Basal Metabolic Rate (BMR) & Healthy Caloric Deficit",
+    "content": "BMR represents the basal energy needed for physiological survival. Total Daily Energy Expenditure (TDEE) = BMR * Physical Activity Factor (1.2 to 1.7). For sustainable fat loss without metabolic adaptation or muscle wasting, maintain a moderate caloric deficit of 300 to 500 kcal/day below TDEE, aiming for 0.5kg weight loss per week.",
+    "keywords": ["calories", "bmr", "tdee", "weight loss", "calorie deficit", "metabolism", "fat loss"]
+  },
+  {
+    "id": "aha_healthy_fats",
+    "source": "AHA Dietary Fats and Cardiovascular Disease Advisory",
+    "category": "nutrition",
+    "title": "Fat Quality: Monounsaturated & Omega-3 Fatty Acids",
+    "content": "Replace industrial trans fats and excess saturated fats with monounsaturated (MUFA) and polyunsaturated (PUFA) fats from olive oil, mustard oil, nuts (walnuts, almonds), and flaxseeds/chia seeds. Ensure adequate Omega-3 fatty acids (ALA, EPA, DHA) to reduce systemic vascular inflammation.",
+    "keywords": ["fats", "omega-3", "cholesterol", "heart health", "nuts", "olive oil", "flaxseed", "inflammation"]
+  },
+  {
+    "id": "sleep_rem_vs_deep",
+    "source": "American Academy of Sleep Medicine (AASM) Sleep Architecture",
+    "category": "sleep",
+    "title": "Sleep Architecture: Slow-Wave Deep Sleep vs REM",
+    "content": "A healthy night's sleep comprises 4-6 cycles of 90 minutes. Stage N3 (Deep Slow-Wave Sleep) accounts for 15-25% of the night and drives physical recovery, growth hormone secretion, and cellular repair. REM sleep (20-25%) facilitates emotional processing, memory consolidation, and neuroplasticity.",
+    "keywords": ["deep sleep", "rem", "sleep cycles", "recovery", "growth hormone", "memory", "n3"]
+  },
+  {
+    "id": "safety_chest_pain_triage",
+    "source": "Emergency Medicine Clinical Triage Protocols",
+    "category": "safety",
+    "title": "Emergency Protocol: Acute Coronary Syndrome (Chest Pain)",
+    "content": "Any report of acute crushing, pressure-like chest pain, pain radiating to the left arm, jaw, neck, or back, especially accompanied by shortness of breath, cold sweat, or nausea, is a medical emergency. The AI agent must immediately halt conversational advice, issue a Level-1 Emergency Red Flag, and instruct the user to call emergency services (112 / 911) immediately.",
+    "keywords": ["chest pain", "heart attack", "emergency", "red flag", "angina", "shortness of breath", "safety"]
+  },
+  {
+    "id": "safety_stroke_fast",
+    "source": "American Stroke Association FAST Protocol",
+    "category": "safety",
+    "title": "Emergency Protocol: Acute Stroke Identification (FAST)",
+    "content": "Signs of acute ischemic stroke include Face drooping, Arm weakness, Speech difficulty, and sudden confusion or loss of balance. Immediate emergency medical response is mandatory. The AI agent must not suggest home remedies or delay urgent hospital care.",
+    "keywords": ["stroke", "face drooping", "speech", "paralysis", "emergency", "fast protocol", "safety"]
+  },
+  {
+    "id": "who_sedentary_behavior",
+    "source": "WHO Guidelines on Sedentary Behaviour",
+    "category": "activity",
+    "title": "Mitigating Prolonged Sedentary Behavior",
+    "content": "High levels of sedentary behavior (>8 hours seated daily) are independently associated with elevated cardiovascular mortality, regardless of leisure-time physical activity. Implement 'exercise snacks'—standing up, doing 10 bodyweight squats, or walking for 2 minutes every 45 minutes of desk work.",
+    "keywords": ["sedentary", "sitting", "desk job", "exercise snacks", "circulation", "posture"]
+  },
+  {
+    "id": "icmr_micronutrients_iron_b12",
+    "source": "ICMR-NIN Micronutrient Standards for Indians",
+    "category": "nutrition",
+    "title": "Iron and Vitamin B12 Requirements in Plant-Based Diets",
+    "content": "Vitamin B12 is synthesized exclusively by microorganisms and is absent from unfortified plant foods; strict vegetarians must consume fortified foods or B12 supplements (cyanocobalamin/methylcobalamin). To maximize non-heme iron absorption from spinach, lentils, and fenugreek, consume them alongside Vitamin C (lemon juice, amla, tomatoes) and avoid tea/coffee within 1 hour of meals.",
+    "keywords": ["iron", "vitamin b12", "anemia", "vegetarian", "lemon", "amla", "tea", "supplements"]
+  },
+  {
+    "id": "acsm_resistance_training_frequency",
+    "source": "ACSM Position Stand on Resistance Training",
+    "category": "activity",
+    "title": "Resistance Training Frequency and Muscle Health",
+    "content": "Perform resistance training 2 to 4 sessions per week targeting major compound muscle groups (squats, lunges, push-ups, rows). Resistance exercise enhances insulin sensitivity via GLUT4 receptor translocation independent of insulin, preserves bone mineral density, and prevents age-related sarcopenia.",
+    "keywords": ["strength training", "gym", "squats", "push-ups", "resistance", "bone density", "sarcopenia"]
+  },
+  {
+    "id": "hydration_exercise_replacement",
+    "source": "ACSM Fluid Replacement During Exercise",
+    "category": "nutrition",
+    "title": "Pre- and Post-Workout Hydration Protocol",
+    "content": "Drink 400-600ml of water 2 hours before strenuous physical activity. During exercise exceeding 45 minutes with profuse sweating, sip 150-250ml every 15-20 minutes with a pinch of electrolytes (sodium, potassium) to prevent hyponatremia and muscle cramping.",
+    "keywords": ["hydration", "sweating", "cramps", "electrolytes", "workout hydration", "water intake"]
+  },
+  {
+    "id": "caffeine_adenosine_half_life",
+    "source": "Clinical Sleep Medicine - Pharmacokinetics of Caffeine",
+    "category": "sleep",
+    "title": "Caffeine Pharmacokinetics & Adenosine Receptor Blocker",
+    "content": "Caffeine is a competitive antagonist of adenosine receptors with an average elimination half-life of 5 to 7 hours and a quarter-life of up to 12 hours. Consuming coffee, energy drinks, or strong tea past 2:00 PM impairs deep slow-wave sleep quality and suppresses nocturnal growth hormone secretion even if the individual falls asleep easily.",
+    "keywords": ["caffeine", "coffee", "tea", "adenosine", "sleep disruption", "stimulants", "bedtime"]
+  },
+  {
+    "id": "mental_recovery_hrv_trends",
+    "source": "Frontiers in Neuroscience - Autonomic Biomarkers",
+    "category": "mental",
+    "title": "Interpreting Heart Rate Variability (HRV) for Recovery",
+    "content": "HRV reflects the beat-to-beat variation in heart rate mediated by autonomic balance. Higher HRV (especially RMSSD) signals strong parasympathetic vagal tone and ready adaptation. A sharp decline (>20% drop from personal baseline) indicates overtraining, inadequate sleep, alcohol consumption, or elevated psychological stress.",
+    "keywords": ["hrv", "rmssd", "autonomic", "vagus nerve", "recovery", "stress score", "nervous system"]
+  },
+  {
+    "id": "safety_starvation_eating_disorder",
+    "source": "Clinical Psychiatry & Dietary Safety Guidelines",
+    "category": "safety",
+    "title": "Safety Guardian: Severe Caloric Restriction & Starvation Warning",
+    "content": "Promoting diets providing less than 1000 kcal/day for adult females or 1200 kcal/day for adult males poses severe risks of cardiac arrhythmia, electrolyte imbalance, gallstone formation, and metabolic collapse. The AI safety guardian must intercede with an explicit clinical warning if a user requests extreme crash dieting.",
+    "keywords": ["crash diet", "starvation", "eating disorder", "extreme weight loss", "safety", "1000 kcal"]
+  }
+]
